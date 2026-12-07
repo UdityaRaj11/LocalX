@@ -1,0 +1,2 @@
+C:/Research/LocalX/mobile/android/app/.cxx/RelWithDebInfo/g68p5873/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Research/LocalX/mobile/android/app/.cxx/RelWithDebInfo/g68p5873/armeabi-v7a/CMakeFiles/rebuild_cache.dir

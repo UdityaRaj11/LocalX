@@ -1,0 +1,14 @@
+# Python / Backend
+backend/.env
+backend/uploads/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Flutter / Android secrets & build artifacts
+mobile/build/
+mobile/.dart_tool/
+mobile/android/key.properties
+mobile/android/**/*.jks
+mobile/android/**/*.keystore
+*.apk

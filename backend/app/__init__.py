@@ -1,0 +1,1 @@
+"""LocalX FastAPI Backend Application."""
